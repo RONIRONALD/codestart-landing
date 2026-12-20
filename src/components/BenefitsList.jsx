@@ -1,10 +1,12 @@
-function BenefitsList() {
-  const programmeName = 'CodeStart'
-  const durationWeeks = 8
+import SectionHeading from './SectionHeading.jsx'
 
+function BenefitsList({ programmeName, durationWeeks }) {
   return (
     <section id="benefits" aria-labelledby="benefits-title">
-      <h2 id="benefits-title">Why train with {programmeName}?</h2>
+      <SectionHeading
+        id="benefits-title"
+        title={`Why train with ${programmeName}?`}
+      />
       <ul>
         <li>Hands-on projects in every lesson</li>
         <li>Small classes with a dedicated mentor</li>

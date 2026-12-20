@@ -1,11 +1,11 @@
-function FeatureCard() {
+function FeatureCard({ icon, title, description }) {
   return (
     <article className="feature-card">
-      <h3>Learn by building</h3>
-      <p>
-        Every lesson ends with a small project that you can add to your
-        portfolio.
+      <p className="feature-icon" aria-hidden="true">
+        {icon}
       </p>
+      <h3>{title}</h3>
+      <p>{description}</p>
     </article>
   )
 }

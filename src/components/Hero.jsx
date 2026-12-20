@@ -1,18 +1,10 @@
-function Hero() {
-  const programmeName = 'CodeStart'
-  const durationWeeks = 8
-  const startDate = '11 January 2027'
-  const feeFcfa = 50000
-  const seats = 30
-
+function Hero({ name, durationWeeks, startDate, feeFcfa, seats }) {
   return (
     <section aria-labelledby="hero-title">
-      <h1 id="hero-title">
-        Start your web development journey with {programmeName}
-      </h1>
+      <h1 id="hero-title">Start your web development journey with {name}</h1>
       <p>
-        {programmeName} is a beginner-friendly {durationWeeks}-week programme
-        that teaches you to build real websites with HTML, CSS, JavaScript and
+        {name} is a beginner-friendly {durationWeeks}-week programme that
+        teaches you to build real websites with HTML, CSS, JavaScript and
         React.
       </p>
       <p>
