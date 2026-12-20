@@ -62,3 +62,14 @@ export const benefits = [
     text: 'A certificate of completion and a portfolio website',
   },
 ]
+
+export const schedule = [
+  { week: 1, topic: 'How the web works, HTML structure and semantic tags' },
+  { week: 2, topic: 'CSS styling, the box model and Flexbox' },
+  { week: 3, topic: 'JavaScript basics: variables, functions and arrays' },
+  { week: 4, topic: 'DOM events and simple interactive pages' },
+  { week: 5, topic: 'Git, GitHub and working on a team project' },
+  { week: 6, topic: 'React components, JSX and props' },
+  { week: 7, topic: 'Bootstrap 5 and responsive layouts' },
+  { week: 8, topic: 'State, forms and the final portfolio project' },
+]

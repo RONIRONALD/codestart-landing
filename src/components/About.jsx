@@ -1,8 +1,16 @@
-function About({ name, durationWeeks }) {
+import { useState } from 'react'
+
+function About({ name, durationWeeks, schedule }) {
+  const [showSchedule, setShowSchedule] = useState(false)
+
+  function handleScheduleClick() {
+    setShowSchedule((currentValue) => !currentValue)
+  }
+
   return (
     <section id="about" className="py-5" aria-labelledby="about-title">
       <div className="container">
-        <div className="row g-4 align-items-center">
+        <div className="row g-4 align-items-start">
           <div className="col-12 col-lg-6">
             <h2 id="about-title" className="fw-bold">
               About the programme
@@ -13,11 +21,30 @@ function About({ name, durationWeeks }) {
               development. Each week combines short explanations with guided lab
               work.
             </p>
-            <p className="mb-0">
+            <p>
               Classes run in the evening and at weekends, so students and
               working people can attend. By the end, every participant has a
               portfolio website and a project on GitHub.
             </p>
+            <button
+              type="button"
+              className="btn btn-outline-primary"
+              aria-expanded={showSchedule}
+              aria-controls="weekly-plan"
+              onClick={handleScheduleClick}
+            >
+              {showSchedule ? 'Hide weekly plan' : 'Show weekly plan'}
+            </button>
+            {showSchedule && (
+              <ol id="weekly-plan" className="list-group mt-3">
+                {schedule.map((item) => (
+                  <li className="list-group-item" key={item.week}>
+                    <span className="fw-semibold">Week {item.week}:</span>{' '}
+                    {item.topic}
+                  </li>
+                ))}
+              </ol>
+            )}
           </div>
           <div className="col-12 col-lg-6">
             <div className="card border-0 bg-light">
