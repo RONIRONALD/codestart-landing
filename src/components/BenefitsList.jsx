@@ -12,16 +12,18 @@ function BenefitsList({ programmeName, items }) {
           id="benefits-title"
           title={`Why train with ${programmeName}?`}
         />
-        <ul className="list-group">
+        <ul className="row row-cols-1 row-cols-md-2 g-3 list-unstyled mb-0">
           {items.map((benefit) => (
-            <li className="list-group-item" key={benefit.id}>
-              <span
-                className="text-success fw-bold me-2"
-                aria-hidden="true"
-              >
-                ✓
-              </span>
-              {benefit.text}
+            <li className="col" key={benefit.id}>
+              <div className="h-100 bg-white border rounded p-3">
+                <span
+                  className="text-success fw-bold me-2"
+                  aria-hidden="true"
+                >
+                  ✓
+                </span>
+                {benefit.text}
+              </div>
             </li>
           ))}
         </ul>

@@ -10,14 +10,15 @@ function Features({ items }) {
           title="What you will learn"
           subtitle="Practical skills that employers and clients look for."
         />
-        <div className="d-grid gap-4">
+        <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
           {items.map((feature) => (
-            <FeatureCard
-              key={feature.id}
-              icon={feature.icon}
-              title={feature.title}
-              description={feature.description}
-            />
+            <div className="col" key={feature.id}>
+              <FeatureCard
+                icon={feature.icon}
+                title={feature.title}
+                description={feature.description}
+              />
+            </div>
           ))}
         </div>
       </div>
