@@ -1,27 +1,24 @@
-/* Global styles for the CodeStart landing page */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+/* Custom styles for CodeStart.
+   Bootstrap is imported first in main.jsx, so these rules can
+   adjust Bootstrap where needed. */
+html {
+  scroll-behavior: smooth;
 }
 
-body {
-  margin: 0;
-  padding: 1rem;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
-  line-height: 1.6;
-  color: #1f2937;
-  background-color: #ffffff;
+/* Stop the sticky navigation bar from covering section headings
+   when a navigation link is clicked. */
+main[id],
+section[id] {
+  scroll-margin-top: 4.5rem;
 }
 
-/* Temporary card styles (replaced by Bootstrap in Task 8) */
-.feature-list {
-  display: grid;
-  gap: 1rem;
+.feature-icon {
+  font-size: 2rem;
+  line-height: 1;
 }
 
-.feature-card {
-  padding: 1rem;
-  border: 1px solid #d1d5db;
-  border-radius: 0.5rem;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

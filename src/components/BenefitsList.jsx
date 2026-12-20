@@ -1,19 +1,31 @@
 import SectionHeading from './SectionHeading.jsx'
 
-function BenefitsList({ programmeName, durationWeeks }) {
+function BenefitsList({ programmeName, items }) {
   return (
-    <section id="benefits" aria-labelledby="benefits-title">
-      <SectionHeading
-        id="benefits-title"
-        title={`Why train with ${programmeName}?`}
-      />
-      <ul>
-        <li>Hands-on projects in every lesson</li>
-        <li>Small classes with a dedicated mentor</li>
-        <li>{durationWeeks * 2} practical lab sessions</li>
-        <li>Evening and weekend sessions for busy learners</li>
-        <li>A certificate of completion and a portfolio website</li>
-      </ul>
+    <section
+      id="benefits"
+      className="bg-light py-5"
+      aria-labelledby="benefits-title"
+    >
+      <div className="container">
+        <SectionHeading
+          id="benefits-title"
+          title={`Why train with ${programmeName}?`}
+        />
+        <ul className="list-group">
+          {items.map((benefit) => (
+            <li className="list-group-item" key={benefit.id}>
+              <span
+                className="text-success fw-bold me-2"
+                aria-hidden="true"
+              >
+                ✓
+              </span>
+              {benefit.text}
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   )
 }
