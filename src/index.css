@@ -12,6 +12,10 @@ section[id] {
   scroll-margin-top: 4.5rem;
 }
 
+.hero-section {
+  background: linear-gradient(135deg, #0b1f4b 0%, #1d4ed8 100%);
+}
+
 .feature-icon {
   font-size: 2rem;
   line-height: 1;
