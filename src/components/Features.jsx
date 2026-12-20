@@ -1,7 +1,7 @@
 import SectionHeading from './SectionHeading.jsx'
 import FeatureCard from './FeatureCard.jsx'
 
-function Features() {
+function Features({ items }) {
   return (
     <section id="features" aria-labelledby="features-title">
       <SectionHeading
@@ -10,21 +10,14 @@ function Features() {
         subtitle="Practical skills that employers and clients look for."
       />
       <div className="feature-list">
-        <FeatureCard
-          icon=""
-          title="HTML and CSS foundations"
-          description="Structure and style web pages that look good on every screen."
-        />
-        <FeatureCard
-          icon=""
-          title="JavaScript essentials"
-          description="Add logic and interactivity with variables, functions and events."
-        />
-        <FeatureCard
-          icon=""
-          title="React components"
-          description="Build reusable interface pieces with React and JSX."
-        />
+        {items.map((feature) => (
+          <FeatureCard
+            key={feature.id}
+            icon={feature.icon}
+            title={feature.title}
+            description={feature.description}
+          />
+        ))}
       </div>
     </section>
   )

@@ -1,14 +1,7 @@
 import Hero from './Hero.jsx'
 import Features from './Features.jsx'
 import BenefitsList from './BenefitsList.jsx'
-
-const programme = {
-  name: 'CodeStart',
-  durationWeeks: 8,
-  startDate: '11 January 2027',
-  feeFcfa: 50000,
-  seats: 30,
-}
+import { programme, features, benefits } from '../data/programmeData.js'
 
 function MainContent() {
   return (
@@ -20,11 +13,8 @@ function MainContent() {
         feeFcfa={programme.feeFcfa}
         seats={programme.seats}
       />
-      <Features />
-      <BenefitsList
-        programmeName={programme.name}
-        durationWeeks={programme.durationWeeks}
-      />
+      <Features items={features} />
+      <BenefitsList programmeName={programme.name} items={benefits} />
     </main>
   )
 }
