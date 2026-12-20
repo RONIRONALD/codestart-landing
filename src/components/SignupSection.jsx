@@ -1,3 +1,5 @@
+import SignupForm from './SignupForm.jsx'
+
 function SignupSection() {
   return (
     <section
@@ -14,9 +16,7 @@ function SignupSection() {
             <p className="text-center text-body-secondary">
               Enter your name and email address to register your interest.
             </p>
-            <div className="border rounded bg-white p-4 text-center text-body-secondary">
-              The signup form will appear here.
-            </div>
+            <SignupForm />
           </div>
         </div>
       </div>
