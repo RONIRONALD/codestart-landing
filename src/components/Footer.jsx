@@ -1,7 +1,10 @@
+// Calculated once when the page loads.
+const currentYear = new Date().getFullYear()
+
 function Footer() {
   return (
     <footer>
-      <p>&copy; 2026 CodeStart. All rights reserved.</p>
+      <p>&copy; {currentYear} CodeStart. All rights reserved.</p>
     </footer>
   )
 }

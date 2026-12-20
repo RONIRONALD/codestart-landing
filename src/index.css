@@ -13,3 +13,15 @@ body {
   color: #1f2937;
   background-color: #ffffff;
 }
+
+/* Temporary card styles (replaced by Bootstrap in Task 8) */
+.feature-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.feature-card {
+  padding: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+}

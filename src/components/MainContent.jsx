@@ -1,8 +1,13 @@
+import Hero from './Hero.jsx'
+import Features from './Features.jsx'
+import BenefitsList from './BenefitsList.jsx'
+
 function MainContent() {
   return (
     <main id="home">
-      <h1>Welcome to CodeStart</h1>
-      <p>A beginner-friendly web development training programme.</p>
+      <Hero />
+      <Features />
+      <BenefitsList />
     </main>
   )
 }
